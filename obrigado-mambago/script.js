@@ -12,7 +12,21 @@ window.addEventListener('scroll', function() {
 document.querySelectorAll('.toggle-item').forEach(item => {
     item.querySelector('.toggle-header').addEventListener('click', () => {
         const content = item.querySelector('.toggle-content');
-        
+
         content.style.display = content.style.display === 'none' ? 'block' : 'none';
     });
+});
+
+// infinite marquee logic
+const marquee = document.querySelector('#marquee');
+const marqueeContent = marquee.innerHTML;
+marquee.innerHTML += marqueeContent.repeat(2);
+let marqueePosition = 0;
+function animateMarquee() {
+    marqueePosition -= 1;
+    marquee.style.transform = `translateX(${marqueePosition}px)`;
+    requestAnimationFrame(animateMarquee);
+}
+window.addEventListener('DOMContentLoaded', () => {
+    animateMarquee();
 });

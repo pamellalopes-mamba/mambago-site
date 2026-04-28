@@ -11,3 +11,261 @@
     font-family: "Poppins", sans-serif;
     text-decoration: none;
 }
+
+body { position: relative; }
+button { cursor: pointer; }
+h1 {
+    color: red;
+}
+h2 { color: blue; }
+h3 { color: green; }
+
+h1 {
+    font-size: 2.7rem;
+    text-transform: uppercase;
+}
+h2, h2 span {
+    text-transform: uppercase;
+    font-size: 2.3rem;
+}
+h3 {
+    font-size: 1.3rem;
+}
+
+.btn {
+    width: fit-content;
+    display: flex;
+    align-items: center;
+    padding: 12px 18px;
+    gap: 12px;
+    border-radius: 12px;
+    font-size: 1.05em;
+    text-transform: uppercase;
+}
+    .btn-primary {
+        background-color: #808080;
+        color: #fff;
+    }
+    .btn-secondary {
+        background-color: #808080;
+        color: #fff;
+    }
+    .btn-icon {
+        width: 24px;
+        color: #fff;
+    }
+
+/* variáveis */
+.text-center {
+    text-align: center;
+}
+.text-bold {
+    font-weight: 800;
+}
+.text-medium {
+    font-weight: 600;
+}
+.text-italic {
+    font-style: italic;
+}
+.text-small {
+    font-size: 0.8rem;
+}
+.text-xsmall {
+    font-size: 0.75rem;
+}
+.short-heading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 24px;
+    max-width: 600px;
+}
+
+/* layout */
+.hero, 
+.sobre,
+.imersoes,
+.cta,
+.video,
+.sobre,
+.skills,
+.timeline,
+.conversao,
+.faq {
+    display: flex;
+    padding: 100px 5vw;
+}
+
+.hero,
+.imersoes,
+.cta {
+    flex-direction: row;
+    justify-content: center;
+    gap: 64px;
+}
+
+.video,
+.skills,
+.sobre,
+.timeline,
+.conversao,
+.faq {
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+}
+
+.hero-content, 
+.imersoes-content {
+    display: flex;
+    gap: 24px;
+    flex-direction: column;
+    max-width: 600px;
+}
+
+.sobre-content {
+    display: flex;
+    gap: 64px;
+    align-items: center;
+}
+
+/* HERO */
+.hero-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.hero-list li .hero-list-icon {
+    margin-right: 12px;
+}
+.actions-row {
+    display: flex;
+    gap: 0px;
+    align-items: flex-start;
+}
+.actions-row div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* VIDEO */
+
+iframe {
+    width: 100%;
+    max-width: 900px;
+    height: 500px;
+    border-radius: 12px;
+}
+
+/* SOBRE */
+.sobre-content div, .sobre-list {
+    max-width: 600px;
+}
+.sobre-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.sobre-list li {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    border: 1px solid #bdbdbd;
+    padding: 12px;
+    border-radius: 12px;
+}
+
+/* SKILLS */
+    .cards-grid {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        grid-template-rows: repeat(5, 1fr);
+        grid-column-gap: 0px;
+        grid-row-gap: 0px;
+        gap: 24px;
+        width: 100%;
+    }
+    .
+    .grid1 { grid-area: 4 / 1 / 5 / 2; }
+    .grid2 { grid-area: 5 / 1 / 6 / 2; }
+    .grid3 { grid-area: 5 / 2 / 6 / 3; }
+    .grid4 { grid-area: 5 / 3 / 6 / 4; }
+    .grid5 { grid-area: 5 / 4 / 6 / 5; }
+    .grid6 { grid-area: 5 / 5 / 6 / 6; }
+    .grid7 { grid-area: 4 / 5 / 5 / 6; }
+    .grid8 { grid-area: 4 / 4 / 5 / 5; }
+    .grid9 { grid-area: 3 / 1 / 4 / 2; }
+    .grid10 { grid-area: 3 / 5 / 4 / 6; }
+
+/* IMERSÕES */
+.imersoes-imgs {
+    position: relative;
+}
+.imersoes-imgs img {
+    width: 400px;
+    height: 600px;
+    border-radius: 12px;
+    margin-bottom: 24px;
+}
+.imersoes-imgs iframe {
+    position: absolute;
+    bottom: 0; right: -30px;
+    width: 200px;
+    height: 200px;
+    border-radius: 12px;
+}
+
+
+
+
+
+
+
+.marquee {
+    width: 290%;
+    overflow: visible;
+    overflow: hidden;
+    background-color: #bdbdbd;
+    color: #fff;
+    padding: 12px 5vw;
+}
+.marquee div {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+.marquee p {
+    font-size: 1.2rem;
+    font-weight: 600;
+    width: max-content;
+}
+#sticky-cta {
+    width: 100%;
+    position: fixed;
+    bottom: 0; z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #bdbdbd;
+    color: #fff;
+    padding: 12px 5vw;
+    transition: transform 0.3s ease;
+}
+#sticky-cta button { font-size: 0.9rem;}
+
+/* TOGGLE */
+.toggle-content {
+    display: none;
+    padding: 10px 0;
+
+}
+
+@media (max-width: 376px) {
+    main {
+        padding: 0px 0.5rem;
+    }
+    
+}
